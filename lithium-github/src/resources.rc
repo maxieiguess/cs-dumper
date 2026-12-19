@@ -1,0 +1,3 @@
+#include "resource_ids.h"
+
+IDR_FA_SOLID RCDATA "../third_party/fa/fa-solid-900.ttf"
